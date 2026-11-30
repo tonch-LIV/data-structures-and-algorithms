@@ -2,7 +2,7 @@
 
 |                  401                           |                 Code                      |             Challenges                |
 |------------------------------------------------|-------------------------------------------|----------------------------------------|
-| - [1 - reverseArray](challenge_01.md)          | - [16 - treeMax](challenge_16.md)         | - [31 - ]()      |
+| - [1 - reverseArray](challenge_01.md)          | - [16 - treeMax](challenge_16.md)         | - [31 - hashmapRepeat](challenge_31.md)      |
 | - [2 - insertShiftArr](challenge_02.md)        | - [17 - Breadth-first](challenge_17.md)   | - [32 - ]()      |
 | - [3 - BinarySearch](challenge_03.md)          | - [18 - treeFizzBuzz](challenge_18.md)    | - [33 - ]()      |
 | - [4 - ]()                                     | - [19 - ]()                               | - [34 - ]()      |
